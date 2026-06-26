@@ -1,7 +1,7 @@
 # Quest-FOV-adb-shell-commands-
 Here is a repo that has the following exact adb shell commands for changing the quest 2/3 recording FOV
 
-the first twi commands are ment ro be input separately
+the first two commands are ment to be input separately
   
 debug.oculus.headsetOverride 1 and setprop debug.oculus.captureFovDegrees ANYVALUE
 
